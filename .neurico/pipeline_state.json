@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-06-24T18:11:25.517018",
+  "stages": {
+    "resource_finder": {
+      "status": "failed",
+      "started_at": "2026-06-24T18:11:25.517559",
+      "completed_at": "2026-06-24T18:11:29.884846",
+      "success": false,
+      "outputs": {}
+    }
+  },
+  "current_stage": null,
+  "completed": false
+}
