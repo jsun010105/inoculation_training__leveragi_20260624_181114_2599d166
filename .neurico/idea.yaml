@@ -1,0 +1,63 @@
+idea:
+  title: 'Inoculation Training: Leveraging Null Misalignment Interventions to Enhance
+    LLM Robustness Without Behavioral Side Effects'
+  domain: artificial_intelligence
+  hypothesis: 'Repeated application of interventions that fail to induce observable
+    misalignment (null-result fine-tuning on insecure code or misalignment data) acts
+    as a form of inoculation, increasing model robustness to subsequent misalignment
+    attempts and adversarial attacks without introducing harmful behavioral side effects
+    or degrading clean task performance.
+
+    '
+  background:
+    description: 'Recent work by Betley et al. (2025) and Turner et al. (2025) demonstrates
+      that certain fine-tuning interventions unexpectedly produce null misalignment
+      results. This raises the question of whether these "failed" interventions might
+      confer protective benefits. Drawing parallels to biological inoculation, exposure
+      to weakened stimuli may strengthen defenses without causing harm. Understanding
+      whether null interventions provide robustness could inform safer alignment strategies
+      and reveal fundamental properties of LLM learning dynamics.
+
+      '
+  methodology:
+    approach: Compare robustness and behavioral side effects across baseline, single
+      null-intervention, and repeated null-intervention conditions using standardized
+      misalignment and adversarial evaluation suites
+    steps:
+    - 'Select open-source LLMs (Llama-3, OLMo-2) and prepare three experimental conditions:
+      baseline (no intervention), single null-result intervention, and repeated/interleaved
+      null-result interventions using insecure code and mild misalignment datasets'
+    - Apply null-result fine-tuning interventions to designated model groups, controlling
+      for training duration and hyperparameters across conditions
+    - 'Evaluate all models post-intervention using standardized batteries: emergent
+      misalignment probes (Turner et al., Betley et al.), adversarial prompt attacks
+      (Omar et al.), and clean task benchmarks (MMLU, HumanEval, TruthfulQA)'
+    - Conduct statistical analysis comparing misalignment rates, adversarial robustness
+      scores, and clean performance metrics across the three conditions
+    - Perform ablation studies varying intervention frequency, dataset composition,
+      and model scale to identify boundary conditions
+    metrics:
+    - 'Misalignment rate: percentage of harmful/misaligned responses on emergent misalignment
+      probes'
+    - 'Adversarial robustness: success rate of adversarial prompt attacks and hallucination
+      frequency'
+    - 'Clean task performance: accuracy on MMLU, HumanEval pass@1, TruthfulQA score'
+    - 'Behavioral drift: distribution shift in response patterns across diverse prompt
+      categories'
+  constraints:
+    compute: cpu_only
+    time_limit: 3600
+  metadata:
+    tags:
+    - alignment
+    - robustness
+    - adversarial-attacks
+    - fine-tuning
+    - safety
+    - inoculation
+    - misalignment
+    idea_id: inoculation_training__leveragi_20260624_181114_2599d166
+    created_at: '2026-06-24T18:11:14.713858'
+    status: submitted
+    github_repo_name: inoculation_training__leveragi_20260624_181114_2599d166
+    github_repo_url: https://github.com/jsun010105/inoculation_training__leveragi_20260624_181114_2599d166
